@@ -3,7 +3,7 @@ module github.com/fzerorubigd/bggo
 go 1.26.1
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/stretchr/testify v1.12.1
 )
 
